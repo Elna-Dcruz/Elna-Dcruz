@@ -29,7 +29,7 @@
 - Prompt Engineering and Generative AI Tools
 - GitHub Copilot and Cursor
 - Final Project
-
+Certificate of Completion: [https://github.com/Elna-Dcruz/certificates/blob/main/Full%20Stack%20Web%20Development%20with%20AI%20Training%20-%20Certificate%20of%20Completion.pdf](https://github.com/Elna-Dcruz/certificates/blob/main/Full%20Stack%20Web%20Development%20with%20AI%20Training%20-%20Certificate%20of%20Completion.pdf)
 ## 🛠️ Technical Skills
 
 **Frontend Development**
