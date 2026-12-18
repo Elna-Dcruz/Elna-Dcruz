@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Banner2.png" width="100%" />
+  <img src="Banner3.png.png" width="100%" />
 </p>
 Hi, I'm Elna D Cruz! 👋
 
