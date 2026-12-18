@@ -1,4 +1,4 @@
-# Hi, I'm Ella D'Cruz! 👋
+# Hi, I'm Ella D Cruz! 👋
 
 🎓 Final Year B.Tech Information Technology Student
 
@@ -60,7 +60,9 @@
 - Git
 - GitHub
 - VS Code
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,php,mysql,python,java,git,github,vscode" />
+</p>
 ## 🚀 Projects
 
 **IoT-Based Water Quality Monitoring System**
