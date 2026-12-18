@@ -2,29 +2,78 @@
 
 🎓 Final Year B.Tech Information Technology Student
 
-💻 Aspiring Full Stack Developer
+💻 Aspiring Full Stack Web Developer | AI Enthusiast
 
-### 👩‍💻 About Me
-- I'm a final-year IT student.
-- Interested in Web Development and Software Development.
-- Currently learning Full Stack Development.
-- Always excited to learn new technologies and improve my skills.
+## 👩‍💻 About Me
+- I'm a final-year B.Tech Information Technology student.
+- Interested in Full Stack Web Development and AI-powered applications.
+- Completed Full Stack Web Development with AI training from Internshala.
+- Passionate about learning new technologies and building practical projects.
 
-### 🛠️ Technical Skills
+## 🎓 Training & Certifications
+
+**Full Stack Web Development With AI**
+- Internshala Trainings | Virtual
+- October 2026 – December 2026
+- Duration: 8 Weeks
+- Final Assessment Score: 85%
+- Successfully completed certified online training.
+
+**Topics Covered:**
+- HTML, CSS and Bootstrap
+- JavaScript and DOM
+- React
+- PHP
+- DBMS, SQL and MySQL
+- AI-Powered Web Development
+- Prompt Engineering and Generative AI Tools
+- GitHub Copilot and Cursor
+- Final Project
+
+## 🛠️ Technical Skills
+
+**Frontend Development**
 - HTML
 - CSS
-- Python
-- Basic Web Development
-
-### 🌱 Currently Learning
+- Bootstrap
 - JavaScript
+- React
+
+**Backend & Database**
+- PHP
+- SQL
+- MySQL
+- DBMS
+
+**Programming Languages**
+- Python
+- Java
+
+**AI Tools**
+- ChatGPT
+- GitHub Copilot
+- Cursor
+- Generative AI Tools
+- Prompt Engineering
+
+**Development Tools**
+- Git
+- GitHub
+- VS Code
+
+## 🚀 Projects
+
+**IoT-Based Water Quality Monitoring System**
+- Developed an IoT-based water quality monitoring project using ESP32 and a turbidity sensor.
+- Worked on hardware integration, programming and web interface development.
+
+## 🌱 Currently Improving
 - Full Stack Development
-- Programming and Problem Solving
+- Problem Solving
+- Programming Skills
+- Building Real-World Projects
 
-### 🚀 Projects
-- IoT-Based Water Quality Monitoring System
-
-### 📫 Connect With Me
+## 📫 Connect With Me
 - GitHub: [My GitHub Profile](https://github.com/)
 
 ---
