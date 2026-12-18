@@ -1,7 +1,7 @@
 <p align="center">
   <img src="banner.png" width="100%" />
 </p>
-# Hi, I'm Elna D Cruz! 👋
+## Hi, I'm Elna D Cruz! 👋
 
 🎓 Final Year B.Tech Information Technology Student
 
