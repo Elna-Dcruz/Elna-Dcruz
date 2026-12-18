@@ -77,6 +77,10 @@ Certificate of Completion: [https://github.com/Elna-Dcruz/certificates/blob/main
 
 ## 📫 Connect With Me
 - GitHub: [My GitHub Profile](https://github.com/)
+## 📊 GitHub Stats
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Elna-Dcruz&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Elna-Dcruz&layout=compact&theme=tokyonight)
 ---
 ⭐ Thanks for visiting my profile!
