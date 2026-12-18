@@ -1,4 +1,4 @@
-# Hi, I'm Ella D Cruz! 👋
+# Hi, I'm Elna D Cruz! 👋
 
 🎓 Final Year B.Tech Information Technology Student
 
